@@ -2,17 +2,18 @@
 
 Public computational companion for **Stability-Decision Fidelity and Operating Headroom in Grid-Connected Photovoltaic Systems with DC Optimizers**. The manuscript baseline and the later mathematical extension are distinguished: R26 is the adopted manuscript; R55 is a conditional finite-horizon research result, not a newly adopted manuscript.
 
-## Start here
+## Start here — HTML application (primary interface)
 
-- [Interactive computational example (Google Colab)](https://colab.research.google.com/github/shaikhamalkawi-ux/pv-dco-stability-headroom/blob/main/notebooks/PV_DCO_Quick_Start.ipynb) — inspect the notebook without signing in; run it in a Colab session. Includes a fresh short-horizon solver example.
-- [Browser application source](docs/index.html) — intended for the repository's GitHub Pages site. Until Pages is enabled and deployment verified, run locally using `python -m http.server 8000 --directory docs` and open `http://localhost:8000`. The application uses no external API or third-party JavaScript.
+- **[Download the standalone HTML application](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/raw/refs/heads/main/docs/index.html)** — save the HTML file and open it in any modern browser. No login, Python, installation, external API, server or network access is required after download. [View HTML source on GitHub](docs/index.html).
+- **[GitHub Pages website](https://shaikhamalkawi-ux.github.io/pv-dco-stability-headroom/)** — deployment URL; public hosting requires the repository owner to enable Pages (`main` / `/docs`). Live deployment has not yet been verified. The standalone HTML file is the immediately available public application.
+- Try the one-click **C011, 0.25 µs, 2 ms** example (covered by the stored prefix), then **C083, 0.25 µs, 2 ms** (HOLD). These are stored model-specific evidence decisions, not operating authorizations.
 - [Frozen evidence summary](docs/evidence.json), [mathematical proof](proof/PROOF_R55.md), [scientific report](proof/REPORT_R55.md), [QA](qa/R55_FINAL_QA.json).
 
 The static calculator evaluates the necessary source-side headroom ceiling from the manuscript; the finite-horizon tool checks whether a requested duration lies inside a stored accepted prefix. No browser full-order eigenvalue solver or arbitrary-plant certification is claimed. For a simple example, choose C011, both steps, and a required 2 ms. The result is HOLD; selecting the finer step alone changes the stored-evidence coverage decision, not the physical plant. The archived 360-condition roster ceiling is 3.140343%; its 5% target is excluded under the stated fixed-source assumptions.
 
-## Run the original interval code
+## Run the original interval code (scientific reproduction only)
 
-Python 3.10+ and NumPy, from repository root. Do not run Python with optimization (`-O`), which disables assertions. The original source was archived with Python 3.13.5 and NumPy 2.3.5; other versions are not exhaustively tested.
+The HTML application is the primary interface. Python and the [optional reproduction notebook](notebooks/PV_DCO_Quick_Start.ipynb) are reserved for scientific reproduction. Python 3.10+ and NumPy, from repository root. Do not run Python with optimization (`-O`), which disables assertions. The original source was archived with Python 3.13.5 and NumPy 2.3.5; other versions are not exhaustively tested.
 
 ```sh
 python -m pip install -r requirements.txt
