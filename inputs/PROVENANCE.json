@@ -1,0 +1,26 @@
+[
+  {
+    "public_file": "inputs/C011_upper_new_R38_window.npz",
+    "selection": "radii[:3] only, lossless; other arrays not needed by reach.source_data",
+    "source_sha256": "abc6ff53437a5e4d89a18cf8ddf9905b8657df9eca34ac118e783f556b88e8cb",
+    "public_sha256": "bdf05784b93eebcdb61b2043dfd63eba5d4c4fd226a4502d6dc5bb0ff21a02b2",
+    "shape": [
+      3,
+      2,
+      400
+    ],
+    "min_hex": "0x1.6f750d226db97p-9"
+  },
+  {
+    "public_file": "inputs/C083_upper_new_R38_window.npz",
+    "selection": "radii[:3] only, lossless; other arrays not needed by reach.source_data",
+    "source_sha256": "2667557e8d7f81bcf1c19a3f31c6502c490e2d949390994350bc61d105f27a70",
+    "public_sha256": "719857912864431eb0c0e235a64bb9ea10822854f1d657ee83bb00464dd0374a",
+    "shape": [
+      3,
+      2,
+      400
+    ],
+    "min_hex": "0x1.c4f02247c7845p-6"
+  }
+]

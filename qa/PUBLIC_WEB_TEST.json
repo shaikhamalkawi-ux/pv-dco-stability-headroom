@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checks": [
+    "C011 common 2ms HOLD",
+    "prefix",
+    "headroom exclusion",
+    "fine 2ms",
+    "exact boundary",
+    "strictly above boundary",
+    "C083 common 1.5ms",
+    "lower target"
+  ],
+  "scope": "Node VM DOM test of client calculation and events; local browser navigation blocked; not a deployed website test"
+}

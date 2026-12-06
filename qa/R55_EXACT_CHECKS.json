@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "counts": {
+    "gram_entries": 15486,
+    "quadratic_support": 744,
+    "signed_force": 900,
+    "mean_displacement": 2000,
+    "integral_state_update": 6000
+  },
+  "total": 25130,
+  "scope": "finite rational identity/support tests; not a second solver"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "counts": {
+    "C011_upper_new": 3720,
+    "C083_upper_new": 3720
+  },
+  "total": 7440,
+  "scope": "15-row cross-group outward Gram containment only"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "scope": "exact rational projection and source-admission checks; Gram interval containment; not independent flow verification",
+  "counts": {
+    "exact_constraint_and_total": 960,
+    "projection_formula": 9600,
+    "non_capacitor_unchanged": 42240,
+    "exact_rank": 2,
+    "non_inclusion_rank": 2,
+    "idempotent": 2,
+    "other_inputs_unchanged": 42,
+    "initial_box_guard": 324,
+    "sparse_exact_entry": 51840,
+    "local_and_mean_gram": 3150
+  },
+  "total": 108162,
+  "cases": [
+    {
+      "case": "C011_upper_new",
+      "rank": 160,
+      "constraint_defect_exact": "0",
+      "radius": "2803476193/2000000000000",
+      "max_correction_squared_exact": "3346691644628009274722945771/16615349947311448411297588253504307200000000000000000000000000",
+      "max_correction_V": 1.4192310476341195e-17,
+      "max_normalized_row_norm_squared": "2596148429267414356994731690363117/2596148429267413814265248164610048"
+    },
+    {
+      "case": "C083_upper_new",
+      "rank": 160,
+      "constraint_defect_exact": "0",
+      "radius": "2764514301/1600000000000",
+      "max_correction_squared_exact": "41645717622367009127050599/106338239662793269832304564822427566080000000000000000000000",
+      "max_correction_V": 1.9789756097745643e-17,
+      "max_normalized_row_norm_squared": "2596148429267414356994731690363117/2596148429267413814265248164610048"
+    }
+  ]
+}

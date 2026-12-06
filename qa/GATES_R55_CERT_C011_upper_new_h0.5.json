@@ -1,0 +1,26 @@
+{
+  "case": "C011_upper_new",
+  "step_us": 0.5,
+  "slabs": 3512,
+  "counts": {
+    "timeline": 3512,
+    "nested_endpoint_chain": 3512,
+    "stored_current_numerator": 3512,
+    "independent_current_geometry": 3512,
+    "raw_positive_electrical_states": 3512,
+    "dc_voltage": 3512,
+    "continuous_raw_duty": 10536,
+    "global_pv_current_positive": 3,
+    "accepted_ac_command_records": 36
+  },
+  "total": 31647,
+  "geometry_current_upper_pu": 0.9986094487918717,
+  "min_raw_pv_V": 0.019781641881413042,
+  "min_dc_V": 8286.36648812707,
+  "max_dc_V": 8313.562850463028,
+  "minimum_ipv_lower_A": 189.02862823072678,
+  "raw_duty_min": 0.8676265819404314,
+  "raw_duty_max": 0.8702064526226618,
+  "status": "PASS",
+  "scope": "stored gate consequences only; no independent propagation or hardware claim"
+}

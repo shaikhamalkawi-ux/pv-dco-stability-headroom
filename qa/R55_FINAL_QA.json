@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "fresh_searches": 4,
+  "replays": 4,
+  "replay_slabs": 23646,
+  "replay_checks": 1442406,
+  "independent_stored_gate_checks": 212980,
+  "projection_checks": 108162,
+  "aggregate_identity_checks": 25130,
+  "cross_gram_checks": 7440,
+  "retrospective_pilot_slabs": 2400,
+  "retrospective_pilot_checks": 144000,
+  "exact_parent_manifest_entries": 107,
+  "exact_inherited_objects": 15,
+  "intentionally_changed_core_files": 2,
+  "scope": "exact source admission and conditional shared-arithmetic witness replay; independent stored gate consequences only; no independent flow or physical verification"
+}

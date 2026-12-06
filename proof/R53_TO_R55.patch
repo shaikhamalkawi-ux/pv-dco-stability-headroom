@@ -1,0 +1,58 @@
+--- R53/code/reach.py
++++ R55/code/reach.py
+@@ -93,6 +93,8 @@
+  r=F((r*10**12).__floor__(),10**12)
+  rowbound=F(100000000000001,100000000000000)
+  assert all(sum(F(float(x))**2 for x in row)<=rowbound**2 for row in a['basis'])
++ from projected_basis import project
++ a,_,_=project(a)
+  return a,r
+ 
+ def initial(a,r):
+--- R53/code/cross_group_r52.py
++++ R55/code/cross_group_r52.py
+@@ -4,7 +4,7 @@
+ from mean_off_r51 import *
+ 
+ def sparse_scaled_rows(a):
+- return [{k:F(float(v))*F(float(s)) for k,v in enumerate(row) if v!=0} for s,row in zip(a['scale'],a['basis'])]
++ return [{k:F(v)*F(float(s)) for k,v in enumerate(row) if v!=0} for s,row in zip(a['scale'],a['basis'])]
+ def smean(rows):
+  out={}
+  for row in rows:
+--- R53/code/r53.py
++++ R55/code/r55.py
+@@ -66,7 +66,7 @@
+  return dict(case=case,factor=str(factor),radius=str(r),step=str(step),step_us=float(step*1000000),certified_us=float(t*1000000),certified_exact=str(t),horizon_us=float(horizon*1000000),decision=reason,steps=len(rows),max_A_upper=maxA/B,max_P_upper=maxP/B,stop=last,checks=checks,joint_transitions=joint.log,joint_commands=joint.command_log,local_counts=local_counts,local_gate_contractions=sum(l.ngate for l in local),mean_counts=[l.avg_count for l in local],cross_counts=cs.count,dc_cross_count=dc.cross_count,dc_joint_counts=dcj_counts,force_joint_counts=force_counts,seconds=time.monotonic()-start,rows=rows),witness
+ 
+ def job(j):
+- c,f,h=j;n=f'{c}_h{float(h*1000000)}';r,w=search(c,f,h,horizon=F(1,50));(root/'results'/f'R53_CERT_{n}.json').write_text(json.dumps(r,indent=2));(root/'results'/f'R53_WIT_{n}.json.gz').write_bytes(gzip.compress(json.dumps(w,separators=(',',':')).encode(),mtime=0));print({k:v for k,v in r.items() if k not in ('rows','joint_transitions','joint_commands')},flush=True)
++ c,f,h=j;n=f'{c}_h{float(h*1000000)}';r,w=search(c,f,h,horizon=F(1,50));(root/'results'/f'R55_CERT_{n}.json').write_text(json.dumps(r,indent=2));(root/'results'/f'R55_WIT_{n}.json.gz').write_bytes(gzip.compress(json.dumps(w,separators=(',',':')).encode(),mtime=0));print({k:v for k,v in r.items() if k not in ('rows','joint_transitions','joint_commands')},flush=True)
+ if __name__=='__main__':
+  jobs=[(c,f,h) for c,f in [('C011_upper_new','1/2'),('C083_upper_new','1/16')] for h in (F(1,2000000),F(1,4000000))]
+  with ProcessPoolExecutor(max_workers=4) as ex:list(ex.map(job,jobs))
+--- R53/code/verify_r53.py
++++ R55/code/verify_r55.py
+@@ -1,4 +1,4 @@
+-from r53 import *
++from r55 import *
+ def check(path):
+  path=Path(path);cert=path.with_name(path.name.replace('WIT_','CERT_').replace('.json.gz','.json'))
+  w=json.loads(gzip.decompress(path.read_bytes()));r=json.loads(cert.read_text());s,v=search(r['case'],r['factor'],F(r['step']),F(str(r['horizon_us']))/1000000,fixed=w)
+--- R53/code/check_r53.py
++++ R55/code/check_r55.py
+@@ -10,7 +10,7 @@
+ for case in ('C011_upper_new','C083_upper_new'):
+  a,r=source_data(root,case);R=sparse_scaled_rows(a);G,O=gram_terms(a)
+  # Independent dense rational construction, using each actual input row.
+- D=[[F(float(s))*F(float(x)) for x in v] for s,v in zip(a['scale'],a['basis'])]
++ D=[[F(float(s))*F(x) for x in v] for s,v in zip(a['scale'],a['basis'])]
+  def mean(ids):return [sum((D[i][k] for i in ids),F(0))/len(ids) for k in range(160)]
+  base=[mean([50*m+5*n+j for n in range(10)]) for m in range(3) for j in range(5)]+D[150:152]
+  allgroups=[(base,G)]+[(base+[mean([50*m+5*k+j for k in range(10) if k!=n]) for j in range(5)],O[m]) for m in range(3) for n in range(10)]
+@@ -45,4 +45,4 @@
+  b=[U+(h*S-h*I0-h*di)/C,I0+(h*U+h*du-h*V-h*dv-R*h*I0-R*h*di)/L,V+(h*I0+h*di-h*J)/Cdc]
+  assert a==b;counts['integral_state_update']+=3
+ out=dict(status='PASS',counts=counts,total=sum(counts.values()),scope='finite rational identity/support tests; not a second solver')
+-(root/'qa'/'R53_EXACT_CHECKS.json').write_text(json.dumps(out,indent=2)+'\n');print(out)
++(root/'qa'/'R55_EXACT_CHECKS.json').write_text(json.dumps(out,indent=2)+'\n');print(out)
