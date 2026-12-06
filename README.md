@@ -4,8 +4,8 @@ Public computational companion for **Stability-Decision Fidelity and Operating H
 
 ## Start here — HTML application (primary interface)
 
-- **[Download the standalone HTML application](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/raw/refs/heads/main/docs/index.html)** — save the HTML file and open it in any modern browser. No login, Python, installation, external API, server or network access is required after download. [View HTML source on GitHub](docs/index.html).
-- **[GitHub Pages website](https://shaikhamalkawi-ux.github.io/pv-dco-stability-headroom/)** — deployment URL; public hosting requires the repository owner to enable Pages (`main` / `/docs`). Live deployment has not yet been verified. The standalone HTML file is the immediately available public application.
+- **[Open the interactive HTML application](https://shaikhamalkawi-ux.github.io/pv-dco-stability-headroom/)** — primary public interface. No account, installation, Python, server or external API is needed. The repository’s [Pages build and deployment](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/actions/runs/47636156912) completed successfully on 6 December 2026.
+- **[Download the standalone HTML application](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/raw/5562b50ac6176c21aa6fe8871432877d8aac155d/docs/index.html)** — immutable offline copy; save and open it in a modern browser. No network access is required after download. [View HTML source](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/blob/5562b50ac6176c21aa6fe8871432877d8aac155d/docs/index.html).
 - Try the one-click **C011, 0.25 µs, 2 ms** example (covered by the stored prefix), then **C083, 0.25 µs, 2 ms** (HOLD). These are stored model-specific evidence decisions, not operating authorizations.
 - [Frozen evidence summary](docs/evidence.json), [mathematical proof](proof/PROOF_R55.md), [scientific report](proof/REPORT_R55.md), [QA](qa/R55_FINAL_QA.json).
 
