@@ -1,0 +1,294 @@
+{
+  "status": "PASS",
+  "tests": 71,
+  "checks": [
+    {
+      "test": "HTML renders without server",
+      "pass": true
+    },
+    {
+      "test": "embedded data equals original",
+      "pass": true
+    },
+    {
+      "test": "default C011 covered",
+      "pass": true
+    },
+    {
+      "test": "default prefix",
+      "pass": true
+    },
+    {
+      "test": "default static 5 percent excluded",
+      "pass": true
+    },
+    {
+      "test": "C083 2 ms HOLD",
+      "pass": true
+    },
+    {
+      "test": "HOLD gap",
+      "pass": true
+    },
+    {
+      "test": "HOLD only accepted range",
+      "pass": true
+    },
+    {
+      "test": "full cycle HOLD",
+      "pass": true
+    },
+    {
+      "test": "full cycle summary limited",
+      "pass": true
+    },
+    {
+      "test": "both resolution blocks",
+      "pass": true
+    },
+    {
+      "test": "C011 0.25 exact endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C011 0.25 just above endpoint HOLD",
+      "pass": true
+    },
+    {
+      "test": "C011 0.25 just below endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C011 0.25 block maxima/minima",
+      "pass": true
+    },
+    {
+      "test": "C011 0.5 exact endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C011 0.5 just above endpoint HOLD",
+      "pass": true
+    },
+    {
+      "test": "C011 0.5 just below endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C011 0.5 block maxima/minima",
+      "pass": true
+    },
+    {
+      "test": "C011 common exact endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C011 common just above endpoint HOLD",
+      "pass": true
+    },
+    {
+      "test": "C011 common just below endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C011 common block maxima/minima",
+      "pass": true
+    },
+    {
+      "test": "C083 0.25 exact endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C083 0.25 just above endpoint HOLD",
+      "pass": true
+    },
+    {
+      "test": "C083 0.25 just below endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C083 0.25 block maxima/minima",
+      "pass": true
+    },
+    {
+      "test": "C083 0.5 exact endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C083 0.5 just above endpoint HOLD",
+      "pass": true
+    },
+    {
+      "test": "C083 0.5 just below endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C083 0.5 block maxima/minima",
+      "pass": true
+    },
+    {
+      "test": "C083 common exact endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C083 common just above endpoint HOLD",
+      "pass": true
+    },
+    {
+      "test": "C083 common just below endpoint covered",
+      "pass": true
+    },
+    {
+      "test": "C083 common block maxima/minima",
+      "pass": true
+    },
+    {
+      "test": "exact first block only",
+      "pass": true
+    },
+    {
+      "test": "partial second block included",
+      "pass": true
+    },
+    {
+      "test": "scientific notation accepted",
+      "pass": true
+    },
+    {
+      "test": "invalid horizon ''",
+      "pass": true
+    },
+    {
+      "test": "invalid horizon 0",
+      "pass": true
+    },
+    {
+      "test": "invalid horizon -1",
+      "pass": true
+    },
+    {
+      "test": "invalid horizon 20.1",
+      "pass": true
+    },
+    {
+      "test": "invalid horizon 0.0001",
+      "pass": true
+    },
+    {
+      "test": "2 percent not excluded",
+      "pass": true
+    },
+    {
+      "test": "zero resistance exact equality",
+      "pass": true
+    },
+    {
+      "test": "exact exclusion at sub-float gap",
+      "pass": true
+    },
+    {
+      "test": "exact below boundary at sub-float gap",
+      "pass": true
+    },
+    {
+      "test": "zero power at 100 percent target equality",
+      "pass": true
+    },
+    {
+      "test": "positive power at 100 percent target excluded",
+      "pass": true
+    },
+    {
+      "test": "invalid static s",
+      "pass": true
+    },
+    {
+      "test": "invalid static r",
+      "pass": true
+    },
+    {
+      "test": "invalid static p",
+      "pass": true
+    },
+    {
+      "test": "invalid static target",
+      "pass": true
+    },
+    {
+      "test": "exact upper domain check",
+      "pass": true
+    },
+    {
+      "test": "reset restores examples",
+      "pass": true
+    },
+    {
+      "test": "exportReport filename",
+      "pass": true
+    },
+    {
+      "test": "exportReport nonempty",
+      "pass": true
+    },
+    {
+      "test": "export report decisions and hash",
+      "pass": true
+    },
+    {
+      "test": "exportCSV filename",
+      "pass": true
+    },
+    {
+      "test": "exportCSV nonempty",
+      "pass": true
+    },
+    {
+      "test": "CSV exact row count and source lineage",
+      "pass": true
+    },
+    {
+      "test": "exportEvidence filename",
+      "pass": true
+    },
+    {
+      "test": "exportEvidence nonempty",
+      "pass": true
+    },
+    {
+      "test": "original evidence download matches",
+      "pass": true
+    },
+    {
+      "test": "all calculations without external requests",
+      "pass": true
+    },
+    {
+      "test": "no browser JavaScript errors",
+      "pass": true
+    },
+    {
+      "test": "no horizontal overflow at 375",
+      "pass": true
+    },
+    {
+      "test": "no horizontal overflow at 390",
+      "pass": true
+    },
+    {
+      "test": "no horizontal overflow at 768",
+      "pass": true
+    },
+    {
+      "test": "no horizontal overflow at 1024",
+      "pass": true
+    },
+    {
+      "test": "no horizontal overflow at 1440",
+      "pass": true
+    }
+  ],
+  "page_errors": [],
+  "request_urls": [],
+  "browser": "Chromium set_content via Playwright (file URL navigation blocked by runtime policy)",
+  "scientific_scope": "Functional application verification only; not new plant verification."
+}
