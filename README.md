@@ -2,9 +2,9 @@
 
 Public computational companion for **Stability-Decision Fidelity and Operating Headroom in Grid-Connected Photovoltaic Systems with DC Optimizers**. The manuscript baseline and the later mathematical extension are distinguished: R26 is the adopted manuscript; R55 is a conditional finite-horizon research result, not a newly adopted manuscript.
 
-## Start here — standalone HTML V4.0
+## Start here — standalone HTML V4.1
 
-- **[Open the English practitioner app](https://shaikhamalkawi-ux.github.io/pv-dco-stability-headroom/Ghassan_Malkawi/)** — new task-based interface and local Excel import/export. The root application URL also serves V4.0.
+- **[Open the English practitioner app](https://shaikhamalkawi-ux.github.io/pv-dco-stability-headroom/Ghassan_Malkawi/)** — new task-based interface and local Excel import/export. The root application URL also serves V4.1. This presentation-only patch displays the full manuscript title and retains the V4.0 computational content.
 - [Download standalone HTML](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/raw/refs/heads/main/docs/Ghassan_Malkawi/index.html), [Excel example](docs/Ghassan_Malkawi/PV32_Example.xlsx), [blank template](docs/Ghassan_Malkawi/PV32_Blank_Template.xlsx), [example results](docs/Ghassan_Malkawi/PV32_Example_Results.xlsx), [instructions and QA](docs/Ghassan_Malkawi/README.md).
 - The application provides numerical single-condition static and voltage-band checks, original finite-prefix evidence queries, exact mathematical teaching examples, and a separate finite thermal scenario preview. All workbook inputs remain in the browser. No arbitrary-plant spectrum, full-flow interval solver or operating authorization is supplied.
 - [Later original scientific source and proofs](Ghassan_Malkawi/README.md). [Archived V2 application](https://shaikhamalkawi-ux.github.io/pv-dco-stability-headroom/v2/) and [immutable V2 commit](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/tree/7759bb68e3460ace236cfbd1059e190a60476825) remain available. Existing evidence, numerical code and inputs have not changed. The R55–R59 source-only extension requires its controlled dependencies for full replay.
