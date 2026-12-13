@@ -1,0 +1,16 @@
+# Core PV-DCO reference and headroom — source-only archive
+
+This directory complements the R55–R59 finite-prefix material. It preserves original implementation source recovered from the verified R26 evidence and the original R23/R24 source archives. It contains no raw source measurements, fitted basis arrays, private parent archives, draft manuscript, waveforms or private reviewer materials. The files are provided for inspection; the full historical replay requires the exact controlled parent inputs. A source-only subset is not a reproducibility claim for a complete numerical experiment.
+
+## Implemented contributions
+
+- `R12_reference/structured_count.py`: common-voltage arrowhead numerical RHP pole counting; `dynamic_grid.py`: exact grouped reference and transverse treatment; `pv32_decision.py`: model-relative finite-point or finite-grid decision interface. Nested `baseline/` contains the inherited local-model, projection and replay implementations. Exact identity in the mathematical model is distinct from numerical contour verification; no interval-verified root counts or equipment safety claim.
+- `R23/static_analysis.py`, `run_spectral.py`, `run_dense.py`, `verify_r23.py`: finite common PCC-reference assessment under static and all-mode numerical screens. Static feasibility alone is not dynamic stability.
+- `R24/margin_analysis.py`, `run_margin_spectra.py`, `verify_r24.py`: model-specific common operating headroom, feasibility and numerical checks; the original R23 scripts are retained for reproducibility of the historical source lineage.
+- `R26/transition.py`, `combined_transition.cpp`, `switch_transition.py`, `verify_r26.py`: selected averaged/ideal-switching transition study and stored-output checker. Sampled and stage extrema are not continuous-time enclosures. A separately initialized successful point is not evidence of a safe path from a different initial state.
+
+## Exact-source requirements
+
+The code retains original directory layout. R12 requires its exact frozen basis arrays, calibration/validation tables, and profile files. R23 and R24 require the authorized R16, R22/R23 parent evidence and original outputs where indicated by the code. R26 requires the exact R16/R24 snapshots and original trajectory ledgers. These inputs are not in this public selection. `SOURCE_ARCHIVES.json` records the verified original package SHA-256 identities, not private acquisition URLs. The historical `R12_CORE_SHA256SUMS.txt` is retained for its baseline identity fingerprint; it lists the full original core, including withheld inputs. Verify this public selection with its own `SHA256SUMS.txt`, not the historical complete-package manifest. The only code edit removes a legacy machine-specific fallback path from `dynamic_grid.py` and fails clearly if the baseline source is absent. Scientific equations, constants, numerical methods and results are unchanged. Python source parses successfully; no fresh full simulations or numeric replay were run for this publication operation. The original archives are preserved without alteration.
+
+R26 remains the adopted scientific manuscript; later integration and editorial work remain author-review material. No new license grant, field validation, or journal acceptance is implied. The existing public V2 app remains unchanged.

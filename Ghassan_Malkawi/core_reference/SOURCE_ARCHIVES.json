@@ -1,0 +1,30 @@
+[
+  {
+    "archive": "PV32_R23_Research_Evidence.zip",
+    "sha256": "7662a07072f05fc349cc5026abb9809cfd9a098fccbe8067e9a5a2c2bcce231f",
+    "manifest_entries": 49,
+    "crc": "PASS",
+    "manifest": "PASS"
+  },
+  {
+    "archive": "PV32_R24_Research_Evidence.zip",
+    "sha256": "84b997fd39f86140cbd4f70814042249b73f05d2a6c7798fe477cc705039adcd",
+    "manifest_entries": 42,
+    "crc": "PASS",
+    "manifest": "PASS"
+  },
+  {
+    "archive": "PV32_R26_Research_Evidence.zip",
+    "sha256": "6f3613bbee7c45fe35e225c044cbc30a50e7b146c9c6f12f9b5e4667651177a3",
+    "manifest_entries": 151,
+    "crc": "PASS",
+    "manifest": "PASS"
+  },
+  {
+    "archive": "PV32_R12R1_Local_Engineering_Evaluator.zip (nested R26 input)",
+    "sha256": "25a37d2135ef0335a5f88956f5e8082d58254c2408e87efc78bfe269bfd75f12",
+    "manifest_entries": 60,
+    "crc": "PASS",
+    "manifest": "PASS"
+  }
+]
