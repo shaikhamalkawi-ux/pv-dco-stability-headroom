@@ -1,0 +1,40 @@
+{
+  "release": "PV-DCO Practitioner V4.0",
+  "language": "English",
+  "runtime": "standalone HTML, inline JS/CSS, embedded public evidence and synthetic input workbooks",
+  "ui_tests": {
+    "passed": 129,
+    "total": 129,
+    "browser": "Chromium offline context, set_content",
+    "direct_file_navigation": "NOT_VERIFIED: managed browser blocks file:// navigation",
+    "page_errors": 0,
+    "outbound_http_requests": 0,
+    "tested_viewport_widths_px": [
+      390,
+      768,
+      1024,
+      1440
+    ]
+  },
+  "interval_tests": {
+    "passed": 170,
+    "total": 170,
+    "scope": "archived rounded-input and synthetic scalar controls; numerical, not directed rounding or plant replay"
+  },
+  "excel": {
+    "input_sheets": [
+      "Model",
+      "Queries",
+      "Thermal (optional)"
+    ],
+    "example": "3 synthetic Model rows, 4 archived-case queries, 3 synthetic Thermal rows",
+    "blank_template": "header-only input sheets and instructions",
+    "import_export": "actual browser import/export and re-import of a point input verified; no Microsoft Excel Desktop trial"
+  },
+  "source_commit": "6ce99cd7622a3c813c266cb2d42f9d217a35dbbf",
+  "previous_app_commit": "7759bb68e3460ace236cfbd1059e190a60476825",
+  "evidence_json_git_blob": "243c3a60dc33ec39f3212a43e72c647135b1c6b1",
+  "scientific_change": false,
+  "html_sha256": "00dfa94add6857754d35d872354f7576cac4650aa22f9e27af10692f40072812",
+  "scope": "Static point/target band numerical screens; exact decimal necessary condition; archived finite-prefix queries; finite thermal preview; synthetic algebra; four original R5 synthetic interval examples. No new plant simulation, arbitrary-plant spectral/flow solve or continuous-wind browser certification. No restricted raw data."
+}

@@ -480,10 +480,10 @@
     },
     {
       "path": "README.md",
-      "sha256": "922b6ffb1b2c8c4ed4384fc7982d208c52e31f6290cae50bbd1b6a0ad7c47818",
-      "git_blob_sha1": "378a8529039b5955bf408dea75c64f737c3a1997",
-      "bytes": 3363,
-      "origin": "New public index from actual source and existing public repository",
+      "sha256": "70457de64c9d321d5de7ab9ee9d5d751e3d1f5f18565c9699a32d155648a2f30",
+      "git_blob_sha1": "e845283b88a1b61c18a935f5a963f2a774391a5b",
+      "bytes": 3725,
+      "origin": "V4 application link update; prior source index archived at 6ce99cd",
       "category": "documentation",
       "byte_exact": false
     },

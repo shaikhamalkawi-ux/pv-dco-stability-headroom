@@ -2,15 +2,12 @@
 
 Public computational companion for **Stability-Decision Fidelity and Operating Headroom in Grid-Connected Photovoltaic Systems with DC Optimizers**. The manuscript baseline and the later mathematical extension are distinguished: R26 is the adopted manuscript; R55 is a conditional finite-horizon research result, not a newly adopted manuscript.
 
-## Start here — HTML application v2.0 (primary interface)
+## Start here — standalone HTML V4.0
 
-- **[Open the interactive HTML application](https://shaikhamalkawi-ux.github.io/pv-dco-stability-headroom/)** — primary public interface. No account, installation, Python, server or external API is needed.
-- **[Download the current standalone HTML file](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/raw/refs/heads/main/docs/index.html)** and open it in a modern browser. [View HTML source](docs/index.html). The [previous immutable HTML snapshot](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/blob/5562b50ac6176c21aa6fe8871432877d8aac155d/docs/index.html) remains available.
-- Try the one-click **C011, 0.25 µs, 2 ms** example (COVERED), then **C083, 0.25 µs, 2 ms** (HOLD). Use the 20 ms example to see unresolved full-cycle coverage. These are model-specific stored evidence queries, not operating authorizations.
-- The updated app displays the requested-time coverage ratio, remaining time reserve or gap, current upper and PV voltage lower summaries over intersected display blocks, terminal gate, both-resolution comparison and exact decimal necessary-headroom decisions. An inverse necessary power ceiling complements the original static bound. Export the current query as JSON, block summaries as CSV, original evidence as JSON, or print a report. The full last intersected block can extend beyond the requested interval. Block summaries are rounded archived display extrema, not new exact witnesses or observed waveforms.
-- [Application functional QA](qa/APP_V2_BROWSER_QA.json), [frozen evidence summary](docs/evidence.json), [mathematical proof](proof/PROOF_R55.md), [scientific report](proof/REPORT_R55.md), [scientific QA](qa/R55_FINAL_QA.json).
-
-No model inputs, certificates, scientific Python modules, or R26/R55 findings were changed for v2.0. The archived 360-condition roster ceiling is 3.140343%; its 5% target is excluded under the stated fixed-source assumptions. The editable single-condition calculator is distinct from that roster. No arbitrary-plant browser solver or full-cycle certification is claimed.
+- **[Open the English practitioner app](https://shaikhamalkawi-ux.github.io/pv-dco-stability-headroom/Ghassan_Malkawi/)** — new task-based interface and local Excel import/export. The root application URL also serves V4.0.
+- [Download standalone HTML](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/raw/refs/heads/main/docs/Ghassan_Malkawi/index.html), [Excel example](docs/Ghassan_Malkawi/PV32_Example.xlsx), [blank template](docs/Ghassan_Malkawi/PV32_Blank_Template.xlsx), [example results](docs/Ghassan_Malkawi/PV32_Example_Results.xlsx), [instructions and QA](docs/Ghassan_Malkawi/README.md).
+- The application provides numerical single-condition static and voltage-band checks, original finite-prefix evidence queries, exact mathematical teaching examples, and a separate finite thermal scenario preview. All workbook inputs remain in the browser. No arbitrary-plant spectrum, full-flow interval solver or operating authorization is supplied.
+- [Later original scientific source and proofs](Ghassan_Malkawi/README.md). [Archived V2 application](https://shaikhamalkawi-ux.github.io/pv-dco-stability-headroom/v2/) and [immutable V2 commit](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/tree/7759bb68e3460ace236cfbd1059e190a60476825) remain available. Existing evidence, numerical code and inputs have not changed. The R55–R59 source-only extension requires its controlled dependencies for full replay.
 
 ## Run the original interval code (scientific reproduction only)
 
