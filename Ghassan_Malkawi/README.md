@@ -6,6 +6,7 @@ Research attribution: Ghassan Malkawi and the PV-DCO project collaborators. This
 - [Public interactive V2 application](https://shaikhamalkawi-ux.github.io/pv-dco-stability-headroom/)
 - [Original R55 public scientific source](https://github.com/shaikhamalkawi-ux/pv-dco-stability-headroom/tree/7759bb68e3460ace236cfbd1059e190a60476825)
 - [Earlier false-stable-boundary companion](https://github.com/shaikhamalkawi-ux/pv-weak-grid-false-stable-boundaries/tree/a49774ab3b8efc0b349260f119e698e66d91880f)
+- [Core reference, static headroom and transition code](core_reference/README.md): R12 numerical structured counting and exact-group reference source, R23 PCC-reference feasibility, R24 headroom, and R26 transitions.
 - [Mathematical checks](mathematics/README.md): exact grouped-spectrum and common-voltage pole-count algebra, static current-cap identities, projection and isolated-network scope.
 - [Finite-prefix audit R56–R59](finite_prefix/README.md): original conditional map checkers, proof notes and aggregate historical QA.
 - [Excel source component](applications/excel_source/README.md), [ContinuousWind code-only preview](applications/continuous_wind/README.md), [INFINITY source-only audit](applications/infinity_source/README.md): separate optional utilities, not new validated plant results.
@@ -15,4 +16,4 @@ The core benchmark uses 40 parallel strings of ten optimizers, with 1,971 constr
 
 The public source-only extension is curated for research inspection and synthetic checks. It does not include unpublished manuscript PDFs/TeX, editorial correspondence, private reviewer archives, raw source measurements, third-party publications, proprietary native binaries, source credentials, or private acquisition links. Exact large operand archives remain controlled inputs. The main public HTML application remains V2. No new simulations, no new scientific baseline adoption, and no journal submission or acceptance are claimed. Publication of selected code does not grant an open-source license or imply institutional/coauthor approval of a new license. See [original rights and scope](../DATA_AND_SCOPE.md). Preserve negative results and unresolved states.
 
-`PROVENANCE.json` records the source origin and exact-byte status of each selected file. `SHA256SUMS.txt` verifies this directory (excluding itself). The separate original repository's checksum manifest remains valid.
+`PROVENANCE.json` records the source origin and exact-byte status of each selected file, including the core reference companion. `SHA256SUMS.txt` verifies this complete directory (excluding itself); the core reference companion also has its own manifest. The separate original repository's checksum manifest remains valid.
