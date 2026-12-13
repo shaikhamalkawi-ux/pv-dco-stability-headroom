@@ -1,0 +1,491 @@
+{
+  "scope": "Source-only publication; original research/data archives retained",
+  "files": [
+    {
+      "path": "finite_prefix/R56/PROOF_R56.md",
+      "sha256": "08d82f628a0cb475e56d5abe1bf6c5825eff5f945d956adb74bf7d0708923530",
+      "git_blob_sha1": "0f09718d2cc0b9114f31dc86946d51900ef45791",
+      "bytes": 5652,
+      "origin": "r56/PROOF_R56.md",
+      "category": "proof",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R56/capture/r55_capture.py",
+      "sha256": "8f13903ea4fd6626242f623e7ecb5b5727b89614610f090bd7c016ed9dc707e4",
+      "git_blob_sha1": "014db8dbaea4a4c799800398784c07e27c30cf59",
+      "bytes": 6229,
+      "origin": "r56/capture/r55_capture.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R56/capture/run_capture.py",
+      "sha256": "37c55239f90c03a48199f272c8b0f4d954b453c8a902c7f85e7392a6a35a2c8a",
+      "git_blob_sha1": "38a64be4070ed80bc67dec37b143a5e63b2f7ac7",
+      "bytes": 1403,
+      "origin": "r56/capture/run_capture.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R56/code/audit_pwm_geometry.py",
+      "sha256": "28b14489b5b9cdfb1664a85ebf06ad6e96b9cc2ff1e6107f656df08b8f4cc84a",
+      "git_blob_sha1": "e287b23ce4585b44b156d63226cc5704e2496900",
+      "bytes": 3755,
+      "origin": "r56/code/audit_pwm_geometry.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R56/code/independent_raw_audit.py",
+      "sha256": "481de22e4be68f58e1ce985ceebf090fa099c2a53f6c6971223db4fca6c6e3a3",
+      "git_blob_sha1": "a5543456ff3e5c3bb62b703e6c8505c9a296a36e",
+      "bytes": 12906,
+      "origin": "r56/code/independent_raw_audit.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R56/code/test_independent_kernel.py",
+      "sha256": "2e43ea0370bc43ffe458599326a47ed029d11f0327bd7b437d2a6c669611fe0e",
+      "git_blob_sha1": "11b907a855cd75220d805793d9abd132a9c32d37",
+      "bytes": 5662,
+      "origin": "r56/code/test_independent_kernel.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R56/qa/R56_FINAL_QA.json",
+      "sha256": "48892f48e0f3f227f9821f17d6a67181968175539aecf305b23652667aa2a706",
+      "git_blob_sha1": "143ae3756b6b80e848210531e033ce146ec4c39b",
+      "bytes": 1919,
+      "origin": "r56/qa/R56_FINAL_QA.json",
+      "category": "archived aggregate QA",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R57/PROOF_R57.md",
+      "sha256": "0b341a0aabde4b0a94dad3a12de69a159e81d27b3e0aa4c99e1b35dc04961a46",
+      "git_blob_sha1": "6751af7336280e574f0e87e31793511231369f42",
+      "bytes": 7413,
+      "origin": "r57/PROOF_R57.md",
+      "category": "proof",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R57/capture/capture_affine.py",
+      "sha256": "2c87073378159aa163a28c29d283d1bf06dcdf2e5fb107d192ba43570a317ddf",
+      "git_blob_sha1": "9940d71032dc4d9f798829f3a4d5e2591f605db6",
+      "bytes": 4452,
+      "origin": "r57/capture/capture_affine.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R57/capture/capture_aggregate.py",
+      "sha256": "a6055bc252f634e926a9d5fba352faa855e694dca801d2e363860bb31ed78ecb",
+      "git_blob_sha1": "408f07cf299a3b394e6013a169cb346dfc8dd13c",
+      "bytes": 3637,
+      "origin": "r57/capture/capture_aggregate.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R57/code/audit_affine_r57.py",
+      "sha256": "b24635c796725d163431e432fd69311591780883c0dc967554d9378bace60970",
+      "git_blob_sha1": "331b675b2add4d13a2ad1d2ef11b6c0f8844e1b4",
+      "bytes": 16165,
+      "origin": "r57/code/audit_affine_r57.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R57/code/audit_aggregate_r57.py",
+      "sha256": "7760a96ea692f119fb4e061ed4d2de9f5090c65f8f785aa1e2c5685e469267c9",
+      "git_blob_sha1": "7b65718d78e1c3ca4fac56c8c36306eb2b05aa2c",
+      "bytes": 13500,
+      "origin": "r57/code/audit_aggregate_r57.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R57/code/independent_raw_audit.py",
+      "sha256": "481de22e4be68f58e1ce985ceebf090fa099c2a53f6c6971223db4fca6c6e3a3",
+      "git_blob_sha1": "a5543456ff3e5c3bb62b703e6c8505c9a296a36e",
+      "bytes": 12906,
+      "origin": "r57/code/independent_raw_audit.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R57/qa/R57_FINAL_QA.json",
+      "sha256": "da6cac5f06b8d876140535807f644efd7025213c1b49944e6529eacdfd295b0e",
+      "git_blob_sha1": "f947a5861d2143fd6fceddf1e7c4230161d0ed8d",
+      "bytes": 2334,
+      "origin": "r57/qa/R57_FINAL_QA.json",
+      "category": "archived aggregate QA",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R58/PROOF_R58.md",
+      "sha256": "2244f415e7d62bc4d834b1c58a9beba9e86ccbc1ba6b523b33796196a44dbe12",
+      "git_blob_sha1": "4b3256cc14a465396f62fe315744481ca322883b",
+      "bytes": 3796,
+      "origin": "r58/PROOF_R58.md",
+      "category": "proof",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R58/capture/ablate_c011_directions_r58.py",
+      "sha256": "76b14b75626331e0a81cbd546758fb8fecdd780b903b599eb5360cbbdb52adad",
+      "git_blob_sha1": "1b8e91d11bec8e9eeb371bcf30fef3561c8869c1",
+      "bytes": 3690,
+      "origin": "r58/capture/ablate_c011_directions_r58.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R58/capture/capture_aggregate_r58.py",
+      "sha256": "60d434035a5febe267d544c8d4c28a759b70f5d4e8923eba47e7165fe3b299fc",
+      "git_blob_sha1": "066c621220a32c9fa4cf663f87da8695d354a399",
+      "bytes": 3655,
+      "origin": "r58/capture/capture_aggregate_r58.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R58/code/audit_affine_r57.py",
+      "sha256": "b24635c796725d163431e432fd69311591780883c0dc967554d9378bace60970",
+      "git_blob_sha1": "331b675b2add4d13a2ad1d2ef11b6c0f8844e1b4",
+      "bytes": 16165,
+      "origin": "r58/code/audit_affine_r57.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R58/code/audit_aggregate_r57.py",
+      "sha256": "7760a96ea692f119fb4e061ed4d2de9f5090c65f8f785aa1e2c5685e469267c9",
+      "git_blob_sha1": "7b65718d78e1c3ca4fac56c8c36306eb2b05aa2c",
+      "bytes": 13500,
+      "origin": "r58/code/audit_aggregate_r57.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R58/code/audit_aggregate_r58.py",
+      "sha256": "1ae264b68541efaeb132aaee50054de31ef9eb410fb12d40d38e7d53dcd32870",
+      "git_blob_sha1": "af10b1a0e4e5b10477d4b89056ca08f0664ce0d0",
+      "bytes": 13582,
+      "origin": "r58/code/audit_aggregate_r58.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R58/code/audit_carrier_residual_r58.py",
+      "sha256": "3f2a49247e22d929290da11cdbc273e6b7c4e1200a76932ee2e013e9c18e59a9",
+      "git_blob_sha1": "f4c4154c11eb62fd28fb1a3813eca8dfd2970e6a",
+      "bytes": 7631,
+      "origin": "r58/code/audit_carrier_residual_r58.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R58/code/audit_effective_refinements_r58.py",
+      "sha256": "30cd707b6ff955954e0386d02d5f5fe2e26e4432a4371afa00078977f7c68be5",
+      "git_blob_sha1": "f7434fd2d8b59517552af84897ee91bd22d89062",
+      "bytes": 3421,
+      "origin": "r58/code/audit_effective_refinements_r58.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R58/code/independent_raw_audit.py",
+      "sha256": "481de22e4be68f58e1ce985ceebf090fa099c2a53f6c6971223db4fca6c6e3a3",
+      "git_blob_sha1": "a5543456ff3e5c3bb62b703e6c8505c9a296a36e",
+      "bytes": 12906,
+      "origin": "r58/code/independent_raw_audit.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R58/qa/R58_FINAL_QA.json",
+      "sha256": "b1d38e7f5e565ea8df48f94d7a022bcf10448c71059b915703c950bc896cd23a",
+      "git_blob_sha1": "f85ffa7b9999ef1b3fbe84184a79a589a6c168c6",
+      "bytes": 1280,
+      "origin": "r58/qa/R58_FINAL_QA.json",
+      "category": "archived aggregate QA",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R59/PROOF_R59.md",
+      "sha256": "ff445c030562c6ddd977393d37dd511f4d4f79251018c60d65939cb9356031cc",
+      "git_blob_sha1": "d66c2e47ecb3f15653d0d224d29eb8f2c468798b",
+      "bytes": 9437,
+      "origin": "r59/PROOF_R59.md",
+      "category": "proof",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R59/capture/capture_pair_dc_r59.py",
+      "sha256": "07c0363e899750866ca7241c0b401964d1d93b19f43027fbd3f8b2e0e92d2314",
+      "git_blob_sha1": "e74469a61bedaf2cc0b6839defa543b30874db6e",
+      "bytes": 4573,
+      "origin": "r59/capture/capture_pair_dc_r59.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R59/code/audit_affine_r57.py",
+      "sha256": "b24635c796725d163431e432fd69311591780883c0dc967554d9378bace60970",
+      "git_blob_sha1": "331b675b2add4d13a2ad1d2ef11b6c0f8844e1b4",
+      "bytes": 16165,
+      "origin": "r59/code/audit_affine_r57.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R59/code/audit_carrier_endpoint_r59.py",
+      "sha256": "75adf16c0a1543e99da343bf4551ff4aac88fbcd60d3dbfd260dfc7724fc3619",
+      "git_blob_sha1": "037b6722e07f61e25139cb5086a2670ed2409ce7",
+      "bytes": 8259,
+      "origin": "r59/code/audit_carrier_endpoint_r59.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R59/code/audit_pair_dc_r59.py",
+      "sha256": "eca3dfcb9c61d64d0d937f519e8adfead54d3b1a68cabd79645299935aa07ecc",
+      "git_blob_sha1": "56d6c30967a1ceec5e329285026120398f3c9768",
+      "bytes": 11482,
+      "origin": "r59/code/audit_pair_dc_r59.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R59/code/audit_signed_pv_r59.py",
+      "sha256": "811689c69e2453c107f9c21295b934e21fe97ac50e1c9859ddd21dc4225dee11",
+      "git_blob_sha1": "8f551e98c04351e91df6e9420ac3cb33b97a5f97",
+      "bytes": 6280,
+      "origin": "r59/code/audit_signed_pv_r59.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R59/code/check_dependency_chain_r59.py",
+      "sha256": "c97f59cbb79424f59b2e665c87004781aa058bbdf92f363645969a29d98f7d1f",
+      "git_blob_sha1": "22506de14069f7d3dba24d25f356f5578521b43c",
+      "bytes": 4595,
+      "origin": "r59/code/check_dependency_chain_r59.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R59/code/independent_raw_audit.py",
+      "sha256": "481de22e4be68f58e1ce985ceebf090fa099c2a53f6c6971223db4fca6c6e3a3",
+      "git_blob_sha1": "a5543456ff3e5c3bb62b703e6c8505c9a296a36e",
+      "bytes": 12906,
+      "origin": "r59/code/independent_raw_audit.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R59/code/test_stage_mutations_r59.py",
+      "sha256": "d71588418dda929b86a4ce3442848f68b2decc69aa979e23be7d851b928dbdde",
+      "git_blob_sha1": "eb0222b00036dabff5c46dc359ecdb873231a114",
+      "bytes": 2430,
+      "origin": "r59/code/test_stage_mutations_r59.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/R59/qa/R59_FINAL_QA.json",
+      "sha256": "093aa1edc6ac9f7c0167e6928c5b072fee2a84db2e3b62eea394d33781615552",
+      "git_blob_sha1": "e5d06eb28b0993dd5f35b8551e4c3ef34303136f",
+      "bytes": 1056,
+      "origin": "r59/qa/R59_FINAL_QA.json",
+      "category": "archived aggregate QA",
+      "byte_exact": true
+    },
+    {
+      "path": "finite_prefix/README.md",
+      "sha256": "b0f237e85342910c958f552d30a632f5931989aa0576a5f21dcd5afb0f2400c4",
+      "git_blob_sha1": "aa83120447ed4059cd7e6968d8641f3290f5f2a8",
+      "bytes": 2688,
+      "origin": "New public navigation, grounded in archived README_R56\u2013R59 and proofs",
+      "category": "documentation",
+      "byte_exact": false
+    },
+    {
+      "path": "finite_prefix/SOURCE_IDENTITIES.json",
+      "sha256": "3f3775b05d9c3dc7a1480819e38b37353817c82ca83199211082f2383bce76a7",
+      "git_blob_sha1": "43929e1b54f1c232ac877e50f259e0dac3c271d2",
+      "bytes": 1694,
+      "origin": "Archived source registers; private URL fields excluded",
+      "category": "documentation",
+      "byte_exact": false
+    },
+    {
+      "path": "mathematics/verify_mathematics.py",
+      "sha256": "d5921b268a4059e6b7552d9a7745de939e19b91c77328bb22e460b977003bb98",
+      "git_blob_sha1": "1b5a0f9a8f1031cabaecc0b281fa4bdcdd3a6a55",
+      "bytes": 5943,
+      "origin": "ep9/verify_mathematics.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "mathematics/isolated_network_symbolic.py",
+      "sha256": "08b57bcc42c7b56c68a9af9b02335d8373eeb1cce09a33c7fc3b8e26cbf50ade",
+      "git_blob_sha1": "46ca66b463564848f6f03ac8e2a2a9d88d2f44c6",
+      "bytes": 4395,
+      "origin": "D3R1 audit_scope.py SHA256 fbbb93ffd2cf8a10e96e2b55c2d4343e5dd8c7e13a24ae1480bf78d72ff8e1b2; analytical section extracted",
+      "category": "source excerpt",
+      "byte_exact": false
+    },
+    {
+      "path": "mathematics/README.md",
+      "sha256": "ad5f493b52670f6f047b40da00d2d80fdb96697b16fc19757b95e3f24a0ff8bf",
+      "git_blob_sha1": "d22567bb65cc69526bca7090013f3653c629a874",
+      "bytes": 1142,
+      "origin": "New source-only instructions from EP9 and D3 audit",
+      "category": "documentation",
+      "byte_exact": false
+    },
+    {
+      "path": "applications/excel_source/excel_batch.js",
+      "sha256": "a2e64fae86857d6f421d6e0137903ea41a9c580d272164876a3d16af1da808d1",
+      "git_blob_sha1": "1573603123bfe2c2c038e72bbb771b5c8a87aaa9",
+      "bytes": 21715,
+      "origin": "v3/practitioner/excel_batch.js",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/excel_source/README.md",
+      "sha256": "fd9b2e7ea4b3875ac5d9f4b12f10b04be1f5f609ae2f5ddc1001c3e56864b080",
+      "git_blob_sha1": "aac4a7797a79d259c7afb5f0b0465f5699265871",
+      "bytes": 560,
+      "origin": "V3 source and its README; source-only disposition",
+      "category": "documentation",
+      "byte_exact": false
+    },
+    {
+      "path": "applications/continuous_wind/app.py",
+      "sha256": "77df46002fc03a4e5810e2d0193d5edd7c464ef930afdd7d8576b1b85090ee07",
+      "git_blob_sha1": "dbd7ae2144722aa13180154301e703371340ef95",
+      "bytes": 5257,
+      "origin": "asp/app.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/continuous_wind/engine.py",
+      "sha256": "b4a131f44e9632e568018850430dd3e4caaac82999af2502b82c93e5031c8658",
+      "git_blob_sha1": "e995dc3165cc017ba6672aaa9bffbd4ede0da395",
+      "bytes": 9020,
+      "origin": "asp/engine.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/continuous_wind/index.html",
+      "sha256": "481425832b33911dad8fa1907fd14dde896e90fc083631d44c4612839eea700f",
+      "git_blob_sha1": "53303ddbc90829ddbd9f0dfde9557482f17e6c27",
+      "bytes": 13061,
+      "origin": "asp/index.html",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/continuous_wind/interval_decimal.py",
+      "sha256": "7f4273c39d45ab281dd26c3a06eba5662a3b7f96f010a1581b6141a6585ff4b1",
+      "git_blob_sha1": "356cd5211c3cd24688c785ffa10a4b029d343f83",
+      "bytes": 2419,
+      "origin": "asp/interval_decimal.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/continuous_wind/test_guards.py",
+      "sha256": "73d66022b77275d818dbd8d3fabf774972a7c27fae7468767b27d32ba577eb47",
+      "git_blob_sha1": "c4e2d31a919e335380343b96d4336edf11bcccc7",
+      "bytes": 2224,
+      "origin": "asp/test_guards.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/continuous_wind/example.csv",
+      "sha256": "4665849205775ce5457d0459a815c57581fe6212aa2fd4f1a52b153f8e1118f4",
+      "git_blob_sha1": "8a5e4802ec6a9295656a46b13cf0960f86512a3c",
+      "bytes": 101,
+      "origin": "asp/example.csv",
+      "category": "synthetic input",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/continuous_wind/START_WINDOWS.cmd",
+      "sha256": "3802c26cab389d166a1865732dfabfbaf1b788407a09abfbed7932e2ca670cf5",
+      "git_blob_sha1": "c5b6a35a9b312f8f682f39744606c0bf8ae82ff6",
+      "bytes": 326,
+      "origin": "asp/START_WINDOWS.cmd",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/continuous_wind/README.md",
+      "sha256": "35bc9a68d2be2e340d15ceb2d68bdb1ea4730973b96425af5e440ad6d90d6f0f",
+      "git_blob_sha1": "4e139215db2a7e208d1399b677b89792ffd504a7",
+      "bytes": 1254,
+      "origin": "R5 original README and runtime; code-only disposition",
+      "category": "documentation",
+      "byte_exact": false
+    },
+    {
+      "path": "applications/infinity_source/audit.py",
+      "sha256": "7209c05aa2fca07275f8264d7bf7ab2cc74a3e038e503ec7a08648885eb80796",
+      "git_blob_sha1": "bee0c34ce6f6eed11dbc728123b93fe9e47bb9fd",
+      "bytes": 13623,
+      "origin": "infinity/audit.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/infinity_source/inherited/engine.py",
+      "sha256": "b4a131f44e9632e568018850430dd3e4caaac82999af2502b82c93e5031c8658",
+      "git_blob_sha1": "e995dc3165cc017ba6672aaa9bffbd4ede0da395",
+      "bytes": 9020,
+      "origin": "infinity/inherited/engine.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/infinity_source/inherited/interval_decimal.py",
+      "sha256": "7f4273c39d45ab281dd26c3a06eba5662a3b7f96f010a1581b6141a6585ff4b1",
+      "git_blob_sha1": "356cd5211c3cd24688c785ffa10a4b029d343f83",
+      "bytes": 2419,
+      "origin": "infinity/inherited/interval_decimal.py",
+      "category": "source",
+      "byte_exact": true
+    },
+    {
+      "path": "applications/infinity_source/README.md",
+      "sha256": "b0e38a71b612b9c5d0e8530eb524196be956a606bd3f0a1ac4e0653b7d29f547",
+      "git_blob_sha1": "fd4a0f5d5af071c11d350857d9231e7b02a3ae6c",
+      "bytes": 920,
+      "origin": "INFINITY R1 code and protocol; source-only disposition",
+      "category": "documentation",
+      "byte_exact": false
+    },
+    {
+      "path": "README.md",
+      "sha256": "e2b467ee88de69287755c36a92a5f2a1e6c6ede620ee3ed576cd86a241224bd4",
+      "git_blob_sha1": "51a2de56403d807d1c7a04423b586f93baf90726",
+      "bytes": 3041,
+      "origin": "New public index from actual source and existing public repository",
+      "category": "documentation",
+      "byte_exact": false
+    }
+  ]
+}

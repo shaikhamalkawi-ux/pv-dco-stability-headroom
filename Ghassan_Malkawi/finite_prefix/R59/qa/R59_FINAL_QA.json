@@ -1,0 +1,40 @@
+{
+  "status": "PASS_CONDITIONAL_FIXED_PREFIX_MAP_DEPENDENCY_AUDIT",
+  "parent_manifest_entries": 227,
+  "stats": {
+    "R59_SIGNED_PV": {
+      "slabs": 11095,
+      "checks": 588037,
+      "runs": 2,
+      "failed_checks": 0
+    },
+    "R59_CARRIER_ENDPOINT": {
+      "slabs": 23646,
+      "checks": 167686,
+      "runs": 4,
+      "failed_checks": 0
+    },
+    "R59_PAIR_DC_AUDIT": {
+      "slabs": 23646,
+      "checks": 3925436,
+      "runs": 4,
+      "failed_checks": 0
+    }
+  },
+  "full_checks": 4681159,
+  "original_distinct_slabs": 23646,
+  "actual_stage_mutations": 28,
+  "detected_stage_mutations": 28,
+  "dependency_checks": 148,
+  "pilot_capture_prefix_records": 2404,
+  "scientific_baseline": "R55 unchanged",
+  "manuscript": "R26/EP3 unchanged; integration candidate next",
+  "fresh_searches": 0,
+  "independent_regeneration": false,
+  "independent_native_or_field": false,
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  }
+}

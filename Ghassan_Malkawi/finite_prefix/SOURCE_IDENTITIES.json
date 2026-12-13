@@ -1,0 +1,48 @@
+[
+  {
+    "release": "55",
+    "filename": "PV32_R55_Exact_Projected_Basis_RESEARCH_ONLY.zip",
+    "sha256": "6d90e6b0c539663b51db1a75badab47af3434592d2ecc517e977ece98125b6a2"
+  },
+  {
+    "release": "56",
+    "filename": "PV32_R56_Independent_RawFlow_PWM_Audit_RESEARCH_ONLY.zip",
+    "sha256": "5ca3743d47506713e1ffe76f459ec082bd0907ac7ae50b31e2cc7548dd0780ee"
+  },
+  {
+    "release": "57",
+    "filename": "PV32_R57_Independent_Affine_Map_Audit_RESEARCH_ONLY.zip",
+    "sha256": "186d97b4b07c9894663feab574c8a021c9398a514bd2e83294a243e903f28fee"
+  },
+  {
+    "release": "58",
+    "filename": "PV32_R58_Full_Aggregate_Carrier_Closure_RESEARCH_ONLY.zip",
+    "sha256": "a23065c23cd1b85b9f1f998f5cec891e11bdd771ba07d913a58544e215d92ba4"
+  },
+  {
+    "release": "59",
+    "filename": "PV32_R59_Independent_Inherited_Map_Closure_RESEARCH_ONLY.zip",
+    "sha256": "d8bfe682eaf7804728b6aed068a7dd42dd1ff3a6db048f2889e173c78ccc9d6b"
+  },
+  {
+    "filename": "PV32_R57_Full_Affine_Operands.zip",
+    "sha256": "42dbd77acbfbfe3b1d1f1f37695fb1c983b7a4a80e95fec098678e6ef52b373a"
+  },
+  {
+    "filename": "PV32_R57_Pilot_Affine_Aggregate_Operands.zip",
+    "sha256": "bc8292e263d949ff652a346dfcbcce5c2b79c84de2c58d1ccbc4a8f145e859bf"
+  },
+  {
+    "filename": "PV32_R58_Full_Aggregate_Operands_C011.zip",
+    "sha256": "9172f04b463443ea49d7380f62faf668b5a6634dcc795b4b75929beba1716ec2"
+  },
+  {
+    "filename": "PV32_R58_Full_Aggregate_Operands_C083.zip",
+    "sha256": "c253bedb003e77b5cad119e2d7632360879618c31baa877a8a21209f46d4edd2"
+  },
+  {
+    "filename": "PV32_R59_Pair_DC_Operands.zip",
+    "sha256": "fcc16981e60001e0a6f63e3beca7bc8b738e4d996dd2636655b922aba1a7125c",
+    "size": 45035632
+  }
+]

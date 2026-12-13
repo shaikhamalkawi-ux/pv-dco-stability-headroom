@@ -1,0 +1,73 @@
+{
+  "status": "PASS_CONDITIONAL_RAW_FLOW_AND_PWM_AUDIT",
+  "parent_sha256": "6d90e6b0c539663b51db1a75badab47af3434592d2ecc517e977ece98125b6a2",
+  "parent_manifest_entries": 78,
+  "shared_witness_captures": 4,
+  "slabs": 23646,
+  "raw_checks": 2679480,
+  "pwm_checks": 851256,
+  "pwm_slab_gate_pairs": 141876,
+  "kernel_tests": 11420,
+  "valid_controls": 1,
+  "invalid_controls_detected": 8,
+  "ac_samples": 154,
+  "dco_samples": 190,
+  "strict_coordinate_checks": 638442,
+  "raw_endpoint_checks": 638442,
+  "failures": 0,
+  "independent_full_flow": false,
+  "independent_physical_validation": false,
+  "fresh_horizon_searches": 0,
+  "manuscript_changed": false,
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "cases": [
+    {
+      "case": "C011_upper_new",
+      "step_us": 0.25,
+      "certified_us": 2259.75,
+      "slabs": 9039,
+      "raw_checks": 1023648,
+      "min_margins_112bit_units": {
+        "strict_raw_tube": "137438953472",
+        "raw_endpoint_outer": "0"
+      }
+    },
+    {
+      "case": "C011_upper_new",
+      "step_us": 0.5,
+      "certified_us": 1756.0,
+      "slabs": 3512,
+      "raw_checks": 398600,
+      "min_margins_112bit_units": {
+        "strict_raw_tube": "137438953472",
+        "raw_endpoint_outer": "0"
+      }
+    },
+    {
+      "case": "C083_upper_new",
+      "step_us": 0.25,
+      "certified_us": 1996.5,
+      "slabs": 7986,
+      "raw_checks": 904368,
+      "min_margins_112bit_units": {
+        "strict_raw_tube": "137438953472",
+        "raw_endpoint_outer": "0"
+      }
+    },
+    {
+      "case": "C083_upper_new",
+      "step_us": 0.5,
+      "certified_us": 1554.5,
+      "slabs": 3109,
+      "raw_checks": 352864,
+      "min_margins_112bit_units": {
+        "strict_raw_tube": "137438953472",
+        "raw_endpoint_outer": "0"
+      }
+    }
+  ]
+}

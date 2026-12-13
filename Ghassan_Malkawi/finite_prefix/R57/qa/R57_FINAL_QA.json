@@ -1,0 +1,83 @@
+{
+  "status": "PASS_CONDITIONAL_AFFINE_FULL_AND_AGGREGATE_PILOT",
+  "parents_manifest_entries": 114,
+  "stats": {
+    "affine_pilot": {
+      "cases": 4,
+      "slabs": 2400,
+      "checks": 1249960,
+      "failures": 0,
+      "mutation_controls": 32,
+      "mutation_controls_detected": 32,
+      "records": {
+        "ac_init": 4,
+        "local_init": 12,
+        "ac_command": 16,
+        "local_sample": 60,
+        "local_step": 7200,
+        "ac_transition": 12
+      }
+    },
+    "affine_full": {
+      "cases": 4,
+      "slabs": 23646,
+      "checks": 12349468,
+      "failures": 0,
+      "mutation_controls": 32,
+      "mutation_controls_detected": 32,
+      "records": {
+        "ac_init": 4,
+        "local_init": 12,
+        "ac_command": 154,
+        "local_sample": 570,
+        "local_step": 70938,
+        "ac_transition": 150
+      }
+    },
+    "aggregate_pilot": {
+      "cases": 4,
+      "slabs": 2400,
+      "checks": 741936,
+      "failures": 0,
+      "mutation_controls": 12,
+      "mutation_controls_detected": 12,
+      "records": {
+        "dc_init": 4,
+        "cross": 2400,
+        "dc_prepare": 2400,
+        "dc_finish": 2400
+      }
+    }
+  },
+  "source_witness_matches": {
+    "local_pilot": 4,
+    "local_full": 4,
+    "aggregate_pilot": 4
+  },
+  "operand_archives": [
+    {
+      "file": "PV32_R57_Full_Affine_Operands.zip",
+      "sha256": "42dbd77acbfbfe3b1d1f1f37695fb1c983b7a4a80e95fec098678e6ef52b373a",
+      "size": 82941728,
+      "manifest_entries": 8
+    },
+    {
+      "file": "PV32_R57_Pilot_Affine_Aggregate_Operands.zip",
+      "sha256": "bc8292e263d949ff652a346dfcbcce5c2b79c84de2c58d1ccbc4a8f145e859bf",
+      "size": 19868968,
+      "manifest_entries": 16
+    }
+  ],
+  "kernel_byte_identical_to_R56": true,
+  "fresh_searches": 0,
+  "independent_complete_flow": false,
+  "independent_native_or_field": false,
+  "manuscript_changed": false,
+  "full_aggregate_audit": false,
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "implementation_incident": "First aggregate logger process reused a patched function closing the previous output stream on third task; recorded failed run, fresh process per task and reran all four; original solver and witness untouched."
+}

@@ -1,0 +1,48 @@
+{
+  "status": "PASS_CONDITIONAL_FULL_AGGREGATE_CARRIER_RESIDUALS_AND_C011_ABLATION",
+  "parent_manifest_entries": 166,
+  "aggregate": {
+    "cases": 4,
+    "slabs": 23646,
+    "checks": 7306954,
+    "failed_checks": 0,
+    "mutation_controls_detected": 12,
+    "local_force_links": 70938
+  },
+  "carrier_pilot": {
+    "slabs": 2400,
+    "checks": 7368,
+    "transitions": 12
+  },
+  "carrier_full": {
+    "slabs": 23646,
+    "checks": 72900,
+    "transitions": 150,
+    "additive_residual_inclusions": 1650,
+    "mutation_controls_detected": 12
+  },
+  "recorded_stage_activity": {
+    "slabs": 23646,
+    "checks": 2601060,
+    "c011_extra_endpoint_changed_slabs": 0,
+    "c083_extra_endpoint_changed_slabs": 999,
+    "raw_cartesian_over_limit_slabs": 0,
+    "raw_pv_lower_nonpositive_slabs": 0
+  },
+  "direction_ablation": {
+    "cases": 2,
+    "slabs": 12551,
+    "unchanged_field_checks": 87857,
+    "shared_replay_checks": 765611
+  },
+  "fresh_horizon_searches": 0,
+  "independent_full_flow": false,
+  "independent_native_or_field": false,
+  "scientific_baseline": "R55",
+  "manuscript": "R26/EP3 unchanged",
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  }
+}
