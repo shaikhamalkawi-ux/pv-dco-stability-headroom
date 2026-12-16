@@ -1,0 +1,43 @@
+{
+  "grouped": 246,
+  "expanded": 10,
+  "stable": 192,
+  "unstable": 54,
+  "reference_replay": 240,
+  "reference_replay_max_abs": 4.6629367034256575e-15,
+  "coordinate_qa": 10,
+  "coordinate_directions": 60,
+  "coordinate_max_relative": 4.810965593105012e-16,
+  "full_dense_max_alpha_difference": 3.2826828755272425e-10,
+  "shift_runs": 2048,
+  "partial_shift_runs": 24,
+  "max_ritz_residual": 6.557111150107577e-11,
+  "max_zero_ritz_residual": 1.6159137988415008e-11,
+  "max_inverse_relative_difference": 5.963638882466511e-13,
+  "max_rhs_relative_residual": 3.306053475307427e-07,
+  "bracket_count_queries": 984,
+  "zero_bracket_pass": 153,
+  "zero_bracket_reject": 93,
+  "multi_bracket_pass": 246,
+  "bracket_holds": 0,
+  "count_parity": 246,
+  "timing_grouped_seconds": {
+    "generic_zero_s": 0.4792419439981919,
+    "generic_multi_s": 9.810453560991153,
+    "schur_multi_s": 22.617426212994577,
+    "count_s": 3.5890198839995135
+  },
+  "count_family_prep_total_s": 0.5672620519996996,
+  "bracket_seconds": {
+    "multi": 4.31166336200157,
+    "zero": 3.7423068110015154
+  },
+  "generic_multi_alpha_max_abs": 1.3872432225170428e-06,
+  "schur_multi_alpha_max_abs": 1.2713722242208014e-06,
+  "generic_multi_alpha_within_1e6": 244,
+  "schur_multi_alpha_within_1e6": 245,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "status": "PASS"
+}

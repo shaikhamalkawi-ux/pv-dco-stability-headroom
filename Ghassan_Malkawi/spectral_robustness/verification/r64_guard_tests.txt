@@ -1,0 +1,64 @@
+Exact elementary product checks: 60
+[
+  {
+    "test": "diagonal stable",
+    "pass_test": true
+  },
+  {
+    "test": "complex pair stable",
+    "pass_test": true
+  },
+  {
+    "test": "unstable pair",
+    "pass_test": true
+  },
+  {
+    "test": "repeated diagonal roots",
+    "pass_test": true
+  },
+  {
+    "test": "nonnormal triangular",
+    "pass_test": true
+  },
+  {
+    "test": "unit scaling nonnormal",
+    "pass_test": true
+  },
+  {
+    "test": "imaginary axis rejected",
+    "pass_test": true
+  },
+  {
+    "test": "zero root rejected",
+    "pass_test": true
+  },
+  {
+    "test": "negative perturbation scale rejected",
+    "pass_test": true
+  },
+  {
+    "test": "size cap rejected",
+    "pass_test": true
+  },
+  {
+    "test": "invalid weights rejected",
+    "pass_test": true
+  },
+  {
+    "test": "out of domain radius rejected",
+    "pass_test": true
+  },
+  {
+    "test": "singular basis not admitted",
+    "pass_test": true
+  },
+  {
+    "test": "boundary and crossing cannot pass strict condition",
+    "pass_test": true
+  },
+  {
+    "test": "zero perturbation coordinate retained",
+    "pass_test": true
+  }
+]
+PASS 15 / 15

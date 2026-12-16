@@ -1,0 +1,22 @@
+{
+  "total_points": 17,
+  "designed_points": 9,
+  "source_conditioned_model_points": 8,
+  "verified_points": 14,
+  "stable_verified_points": 11,
+  "unstable_verified_points": 3,
+  "hold_points": 3,
+  "structured_radius_is_relative_fraction": true,
+  "stable_radius_range": [
+    0.0011125955581665,
+    0.0119330768585205
+  ],
+  "unstable_radius_range": [
+    0.0051930627822875,
+    0.0355615148544311
+  ],
+  "structured_greater_than_two_implemented_comparators": 14,
+  "source_refits": 6,
+  "witness_candidates": 18,
+  "verified_count_changing_witnesses": 10
+}

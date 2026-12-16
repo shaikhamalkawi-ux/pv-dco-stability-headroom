@@ -1,0 +1,16 @@
+{
+  "batches": [
+    "full",
+    "panel",
+    "panel",
+    "stress",
+    "strong"
+  ],
+  "routes": 2520,
+  "checked_count_queries": 9821,
+  "count_matches": 9821,
+  "verified_mode_vectors": 1570,
+  "max_expanded_chart_ritz": 1.4041969066574905e-11,
+  "all_brackets_contain_reference": true,
+  "all_decisive_signs_match": true
+}
